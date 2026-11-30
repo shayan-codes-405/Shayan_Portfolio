@@ -2,6 +2,7 @@ import React, { Component } from "react";
 import Header from "../../components/header/Header";
 import Footer from "../../components/footer/Footer";
 import GithubRepoCard from "../../components/githubRepoCard/GithubRepoCard";
+import ProjectModal from "../../components/projectModal/ProjectModal";
 import PublicationCard from "../../components/publicationsCard/PublicationCard";
 import Button from "../../components/button/Button";
 import TopButton from "../../components/topButton/TopButton";
@@ -17,6 +18,21 @@ import "./Projects.css";
 import ProjectsImg from "./ProjectsImg";
 
 class Projects extends Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      selectedProject: null,
+    };
+  }
+
+  handleSelectProject = (project) => {
+    this.setState({ selectedProject: project });
+  };
+
+  handleCloseModal = () => {
+    this.setState({ selectedProject: null });
+  };
+
   render() {
     const theme = this.props.theme;
     return (
@@ -26,10 +42,6 @@ class Projects extends Component {
           <Fade bottom duration={2000} distance="40px">
             <div className="projects-heading-div">
               <div className="projects-heading-img-div">
-                {/* <img
-											src={require(`../../assets/images/${projectsHeader["avatar_image_path"]}`)}
-											alt=""
-										/> */}
                 <ProjectsImg theme={theme} />
               </div>
               <div className="projects-heading-text-div">
@@ -51,9 +63,26 @@ class Projects extends Component {
         </div>
         <div className="repo-cards-div-main">
           {ProjectsData.data.map((repo) => {
-            return <GithubRepoCard repo={repo} key={repo.id} theme={theme} />;
+            return (
+              <GithubRepoCard
+                repo={repo}
+                key={repo.id}
+                theme={theme}
+                onSelectProject={this.handleSelectProject}
+              />
+            );
           })}
         </div>
+
+        {/* Interactive Project Modal with Slideshow & Detailed Overview */}
+        {this.state.selectedProject && (
+          <ProjectModal
+            project={this.state.selectedProject}
+            theme={theme}
+            onClose={this.handleCloseModal}
+          />
+        )}
+
         <Button
           text={"More Projects"}
           className="project-button"

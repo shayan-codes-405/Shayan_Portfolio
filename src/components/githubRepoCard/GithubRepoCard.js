@@ -3,75 +3,147 @@ import ProjectLanguages from "../../components/projectLanguages/ProjectLanguages
 import "./GithubRepoCard.css";
 import { Fade } from "react-reveal";
 
-export default function GithubRepoCard({ repo, theme }) {
-  function openRepoinNewTab(url) {
-    var win = window.open(url, "_blank");
-    win.focus();
-  }
+export default function GithubRepoCard({ repo, theme, onSelectProject }) {
+  const images = repo.images || [];
+  const thumbnail = images.length > 0 ? images[0] : null;
+
+  const handleClick = (e) => {
+    // If user clicked directly on an external anchor tag, let the anchor work
+    if (e.target.closest("a")) return;
+    if (onSelectProject) {
+      onSelectProject(repo);
+    }
+  };
 
   return (
-    <div className="repo-card-div" style={{ backgroundColor: theme.highlight }}>
-      <Fade bottom duration={2000} distance="40px">
-        <div key={repo.id} onClick={() => openRepoinNewTab(repo.url)}>
-          <div className="repo-name-div">
-            <svg
-              aria-hidden="true"
-              className="octicon repo-svg"
-              height="16"
-              role="img"
-              viewBox="0 0 12 16"
-              width="12"
-            >
-              <path
-                fill-rule="evenodd"
-                d="M4 9H3V8h1v1zm0-3H3v1h1V6zm0-2H3v1h1V4zm0-2H3v1h1V2zm8-1v12c0 .55-.45 1-1 1H6v2l-1.5-1.5L3 16v-2H1c-.55 0-1-.45-1-1V1c0-.55.45-1 1-1h10c.55 0 1 .45 1 1zm-1 10H1v2h2v-1h3v1h5v-2zm0-10H2v9h9V1z"
-              ></path>
-            </svg>
-            <p className="repo-name" style={{ color: theme.text }}>
-              {repo.name}
-            </p>
-          </div>
-          <p className="repo-description" style={{ color: theme.text }}>
-            {repo.description}
-          </p>
-          <div className="repo-details">
+    <div
+      className="repo-card-div"
+      style={{
+        backgroundColor: theme.highlight || "#ffffff",
+        color: theme.text,
+      }}
+      onClick={handleClick}
+    >
+      <Fade bottom duration={1500} distance="30px">
+        <div key={repo.id} className="repo-card-inner">
+          {/* Project Preview Thumbnail Banner */}
+          {thumbnail && (
+            <div className="repo-thumbnail-wrapper">
+              <img
+                src={process.env.PUBLIC_URL + thumbnail.src}
+                alt={thumbnail.caption || repo.name}
+                className="repo-thumbnail-img"
+              />
+              <div className="repo-thumbnail-overlay">
+                <span className="repo-overlay-btn">
+                  <i className="fas fa-images" style={{ marginRight: "6px" }}></i>
+                  View Overview & Slideshow
+                </span>
+              </div>
+              {images.length > 1 && (
+                <span className="repo-slide-count-badge">
+                  <i className="fas fa-layer-group" style={{ marginRight: "5px" }}></i>
+                  {images.length} Slides
+                </span>
+              )}
+              {repo.live_url && (
+                <span className="repo-live-badge">
+                  <span className="repo-pulse-dot"></span>
+                  Live Web App
+                </span>
+              )}
+            </div>
+          )}
+
+          {/* Project Info Header */}
+          <div className="repo-content-wrapper">
+            <div className="repo-name-div">
+              <i
+                className="fas fa-project-diagram repo-icon"
+                style={{ color: theme.imageHighlight }}
+              ></i>
+              <p className="repo-name" style={{ color: theme.text }}>
+                {repo.name}
+              </p>
+            </div>
+
             <p
-              className="repo-creation-date subTitle"
+              className="repo-description"
               style={{ color: theme.secondaryText }}
             >
-              Created on {repo.createdAt.split("T")[0]}
+              {repo.description}
             </p>
-            <ProjectLanguages
-              className="repo-languages"
-              logos={repo.languages}
-            />
+
+            <div className="repo-details">
+              {repo.createdAt && (
+                <p
+                  className="repo-creation-date subTitle"
+                  style={{ color: theme.secondaryText }}
+                >
+                  <i className="far fa-calendar-alt" style={{ marginRight: "5px" }}></i>
+                  {repo.createdAt.split("T")[0]}
+                </p>
+              )}
+              <ProjectLanguages
+                className="repo-languages"
+                logos={repo.languages}
+              />
+            </div>
+
+            {/* Quick Action Buttons */}
+            <div className="repo-actions-div">
+              <button
+                type="button"
+                className="repo-action-btn overview-btn"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  if (onSelectProject) onSelectProject(repo);
+                }}
+                style={{
+                  backgroundColor: theme.imageHighlight,
+                  color: "#ffffff",
+                }}
+              >
+                <i className="fas fa-expand-arrows-alt" style={{ marginRight: "6px" }}></i>
+                Overview & Slides
+              </button>
+
+              {repo.live_url && (
+                <a
+                  href={repo.live_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="repo-action-btn live-btn"
+                  onClick={(e) => e.stopPropagation()}
+                  style={{
+                    backgroundColor: "#10b981",
+                    color: "#ffffff",
+                  }}
+                >
+                  <i className="fas fa-external-link-alt" style={{ marginRight: "6px" }}></i>
+                  Live Demo
+                </a>
+              )}
+
+              {repo.github_url && (
+                <a
+                  href={repo.github_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="repo-action-btn github-btn"
+                  onClick={(e) => e.stopPropagation()}
+                  style={{
+                    backgroundColor: theme.body,
+                    color: theme.text,
+                    border: `1px solid rgba(0,0,0,0.15)`,
+                  }}
+                >
+                  <i className="fab fa-github" style={{ marginRight: "6px" }}></i>
+                  GitHub
+                </a>
+              )}
+            </div>
           </div>
-          {/* <div className="repo-stats">
-          <div className="repo-left-stat">
-            <span>
-              <div className="language-color" style={{ backgroundColor: repo.node.primaryLanguage.color }}></div>
-              <p>{repo.node.primaryLanguage.name}</p>
-            </span>
-            <span>
-              <svg aria-hidden="true" className="octicon" height="16" role="img" viewBox="0 0 10 16" width="10" fill="rgb(106, 115, 125)" className="repo-star-svg">
-                <path
-                  fill-rule="evenodd"
-                  d="M8 1a1.993 1.993 0 0 0-1 3.72V6L5 8 3 6V4.72A1.993 1.993 0 0 0 2 1a1.993 1.993 0 0 0-1 3.72V6.5l3 3v1.78A1.993 1.993 0 0 0 5 15a1.993 1.993 0 0 0 1-3.72V9.5l3-3V4.72A1.993 1.993 0 0 0 8 1zM2 4.2C1.34 4.2.8 3.65.8 3c0-.65.55-1.2 1.2-1.2.65 0 1.2.55 1.2 1.2 0 .65-.55 1.2-1.2 1.2zm3 10c-.66 0-1.2-.55-1.2-1.2 0-.65.55-1.2 1.2-1.2.65 0 1.2.55 1.2 1.2 0 .65-.55 1.2-1.2 1.2zm3-10c-.66 0-1.2-.55-1.2-1.2 0-.65.55-1.2 1.2-1.2.65 0 1.2.55 1.2 1.2 0 .65-.55 1.2-1.2 1.2z"
-                ></path>
-              </svg>
-              <p>{repo.node.forkCount}</p>
-            </span>
-            <span>
-              <svg aria-hidden="true" className="octicon" height="16" role="img" viewBox="0 0 14 16" width="14" fill="rgb(106, 115, 125)" className="repo-star-svg">
-                <path fill-rule="evenodd" d="M14 6l-4.9-.64L7 1 4.9 5.36 0 6l3.6 3.26L2.67 14 7 11.67 11.33 14l-.93-4.74L14 6z"></path>
-              </svg>
-              <p>{repo.node.stargazers.totalCount}</p>
-            </span>
-          </div>
-          <div className="repo-right-stat">
-            <p>{repo.node.diskUsage} KB</p>
-          </div>
-        </div> */}
         </div>
       </Fade>
     </div>

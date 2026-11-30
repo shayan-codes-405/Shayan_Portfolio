@@ -2,10 +2,14 @@
   "data": [
     {
       "id": "proj-hisabkitab",
-      "name": "HisabKitab – Multi-Branch Retail ERP & Automated Invoicing Engine",
+      "name": "HisabKitab \u2013 Multi-Branch Retail ERP & Automated Invoicing Engine",
       "createdAt": "2026-11-01T10:00:00Z",
       "url": "https://github.com/shayan-codes-405/EasyInvoice-Pro.git",
-      "description": "Enterprise retail operating platform supporting multi-tenant store isolation across diverse commercial trades to eliminate counter checkout delays and stock reconciliation errors. Automated wholesale-to-retail stock reconciliation, GST compliance, on-the-fly vector A4 PDF invoice generation, and real-time revenue analytics via Chart.js.",
+      "live_url": null,
+      "github_url": "https://github.com/shayan-codes-405/EasyInvoice-Pro.git",
+      "category": "software",
+      "description": "Enterprise retail operating platform supporting multi-tenant store isolation across diverse commercial trades to eliminate counter checkout delays and stock reconciliation errors. Automated wholesale-to-retail stock reconciliation, GST compliance, on-the-fly vector A4 PDF invoice generation, and real-time revenue analytics.",
+      "detailed_description": "HisabKitab is an enterprise multi-branch retail ERP and automated billing engine built to streamline point-of-sale activities, wholesale-to-retail inventory management, and multi-store operations. Features multi-tenant store isolation, automated GST/tax mappings, barcode scanning, printable vector invoices, real-time revenue telemetry, and staff access control.",
       "isFork": false,
       "languages": [
         {
@@ -21,21 +25,81 @@
           "iconifyClass": "logos-react"
         },
         {
-          "name": "MongoDB",
-          "iconifyClass": "simple-icons:mongodb"
+          "name": "PostgreSQL",
+          "iconifyClass": "logos-postgresql"
         },
         {
           "name": "Docker",
           "iconifyClass": "logos-docker-icon"
         }
+      ],
+      "highlights": [
+        "Architected multi-tenant store isolation allowing retail businesses to manage multiple branches with independent stock and sales data.",
+        "Built instant POS invoice generation engine with live tax calculations, item discounts, and dual A4 / thermal print formats.",
+        "Engineered wholesale-to-retail inventory reconciliation with automated low-stock warnings and vendor purchase tracking.",
+        "Integrated interactive revenue analytics, margin heatmaps, and staff role-based permissions."
+      ],
+      "images": [
+        {
+          "src": "/projects/hisabkitab/Dashboard.png",
+          "caption": "Executive Operations Dashboard & Revenue Telemetry"
+        },
+        {
+          "src": "/projects/hisabkitab/InvoicePortal.png",
+          "caption": "Interactive Invoicing Portal & POS Billing Terminal"
+        },
+        {
+          "src": "/projects/hisabkitab/invoiceCreate.png",
+          "caption": "Real-Time Invoice Creation & Dynamic Tax Calculation"
+        },
+        {
+          "src": "/projects/hisabkitab/printinvoice.png",
+          "caption": "Printable Vector A4 & Thermal Receipt Layout"
+        },
+        {
+          "src": "/projects/hisabkitab/inventory.png",
+          "caption": "Centralized Inventory & Stock Tracking Matrix"
+        },
+        {
+          "src": "/projects/hisabkitab/stockTray.png",
+          "caption": "Stock Tray Reconciliation & Depletion Alerts"
+        },
+        {
+          "src": "/projects/hisabkitab/vendorTray.png",
+          "caption": "Vendor Supply Management & Procurement Records"
+        },
+        {
+          "src": "/projects/hisabkitab/addProduct.png",
+          "caption": "Catalog Product Creation & Multi-Tier Pricing"
+        },
+        {
+          "src": "/projects/hisabkitab/BusinessSwitch.png",
+          "caption": "Multi-Branch Business Switcher & Tenant Isolation"
+        },
+        {
+          "src": "/projects/hisabkitab/staffAndStore.png",
+          "caption": "Staff Access Control & Branch Permissions"
+        },
+        {
+          "src": "/projects/hisabkitab/signIn.png",
+          "caption": "Secure Authentication & Role-Based Login"
+        },
+        {
+          "src": "/projects/hisabkitab/signUp.png",
+          "caption": "Merchant Onboarding & Account Registration"
+        }
       ]
     },
     {
       "id": "proj-agrobuddy",
-      "name": "AgroBuddy – Mandi-to-Market Supply Chain Optimizer",
+      "name": "AgroBuddy \u2013 Mandi-to-Market Supply Chain Optimizer",
       "createdAt": "2026-09-25T10:00:00Z",
-      "url": "https://agro-buddy-psi.vercel.app/",
+      "url": "https://github.com/shayan-codes-405/AgroBuddy.git",
+      "live_url": "https://agro-buddy-psi.vercel.app/",
+      "github_url": "https://github.com/shayan-codes-405/AgroBuddy.git",
+      "category": "ai",
       "description": "Architected an end-to-end agricultural supply chain intelligence platform unifying 60,000+ cleaned mandi records, DuckDB in-memory OLAP engine, Scikit-learn risk modeling, and LangGraph agentic decision copilot powered by Groq Llama-3.3-70B with dynamic Apache ECharts visual generation.",
+      "detailed_description": "AgroBuddy is an AI-driven Mandi-to-Market agricultural supply chain intelligence platform designed to eliminate perishable commodity transit delays and optimize farm-to-mandi price arbitrage. By harmonizing 60,000+ historical and live market transaction records, the system empowers logistics operators, farmers, and distributors with real-time price intelligence, predictive yield analytics, and multi-mandi route optimization.",
       "isFork": false,
       "languages": [
         {
@@ -58,14 +122,79 @@
           "name": "React",
           "iconifyClass": "logos-react"
         }
+      ],
+      "highlights": [
+        "Harmonized 60,000+ cleaned mandi records with DuckDB in-memory OLAP engine for sub-second analytical aggregations.",
+        "Engineered an autonomous LangGraph agentic copilot powered by Groq Llama-3.3-70B that converts conversational queries into interactive Apache ECharts visualizations.",
+        "Trained Scikit-learn classification & regression models to quantify market risk, forecast price trends, and optimize freight logistics.",
+        "Deployed 13 specialized operational modules including Command Center, Supply Pulse, Farmer Price Watch, Logistics Dispatch, and Mandi Risk Arbitrage.",
+        "Live production web application deployed on Vercel with responsive interactive dashboards."
+      ],
+      "images": [
+        {
+          "src": "/projects/agrobuddy/Command Center.png",
+          "caption": "Command Center \u2013 Real-Time Operational Overview"
+        },
+        {
+          "src": "/projects/agrobuddy/Supply Pulse.png",
+          "caption": "Supply Pulse \u2013 Commodity Inflow & Outflow Analytics"
+        },
+        {
+          "src": "/projects/agrobuddy/Farmer Price Watch.png",
+          "caption": "Farmer Price Watch \u2013 Live Mandi Price Arbitrage"
+        },
+        {
+          "src": "/projects/agrobuddy/Logistics Command.png",
+          "caption": "Logistics Command \u2013 Transit Routes & Freight Optimization"
+        },
+        {
+          "src": "/projects/agrobuddy/Weather & Operations.png",
+          "caption": "Weather & Operations \u2013 Climate Impact & Risk Modeling"
+        },
+        {
+          "src": "/projects/agrobuddy/Mandi Risk.png",
+          "caption": "Mandi Risk \u2013 Volatility Heatmap & Predictive Alerts"
+        },
+        {
+          "src": "/projects/agrobuddy/Forecasting.png",
+          "caption": "Forecasting \u2013 Time-Series Price Trend Projections"
+        },
+        {
+          "src": "/projects/agrobuddy/AI Chatbot 1.png",
+          "caption": "Ask AgroBuddy \u2013 Autonomous Agentic Decision Copilot"
+        },
+        {
+          "src": "/projects/agrobuddy/AI Chatbot 2.png",
+          "caption": "Agentic Copilot \u2013 Context-Aware Query Answering"
+        },
+        {
+          "src": "/projects/agrobuddy/AI Chatbot 3.png",
+          "caption": "Diagnostics \u2013 Automated Root-Cause & ECharts Generation"
+        },
+        {
+          "src": "/projects/agrobuddy/Model Evaluation.png",
+          "caption": "Model Evaluation \u2013 Cross-Validation & Metric Comparison"
+        },
+        {
+          "src": "/projects/agrobuddy/Model Registry.png",
+          "caption": "Model Registry \u2013 Versioned Artifacts & Hyperparameters"
+        },
+        {
+          "src": "/projects/agrobuddy/Experiment Conducted.png",
+          "caption": "Experimentation \u2013 ML Tracking & Iteration Logs"
+        }
       ]
     },
     {
       "id": "proj-telecom-churn",
       "name": "Telecom Customer Churn Prediction & Retention Analytics",
       "createdAt": "2026-07-15T12:00:00Z",
-      "url": "https://telco-churn-70pb.onrender.com/",
+      "url": "https://github.com/shayan-codes-405/Telecom-Customer-Churn-Prediction.git",
+      "live_url": "https://telco-churn-70pb.onrender.com/",
+      "github_url": "https://github.com/shayan-codes-405/Telecom-Customer-Churn-Prediction.git",
+      "category": "ml",
       "description": "Modeled a machine learning classification pipeline using Random Forest across 4,250 subscriber records and 20 behavioral features, achieving 91.4% ROC-AUC score to preemptively identify at-risk accounts. Deployed live on Render with Chart.js analytics and retention KPIs.",
+      "detailed_description": "Engineered an end-to-end Machine Learning pipeline to analyze subscriber demographics, billing methods, contract durations, tech support interactions, and internet usage. The solution identifies churn probability in real time and equips customer success teams with prescriptive retention strategies.",
       "isFork": false,
       "languages": [
         {
@@ -84,14 +213,34 @@
           "name": "Render",
           "iconifyClass": "simple-icons:render"
         }
+      ],
+      "highlights": [
+        "Modeled supervised classification pipelines (Random Forest & Logistic Regression) on 4,250 records with 20 features.",
+        "Achieved 91.4% ROC-AUC score and strong recall on minority churn instances through SMOTE resynthesis.",
+        "Performed rigorous Exploratory Data Analysis (EDA) uncovering key churn drivers (month-to-month contracts & fiber optics).",
+        "Constructed interactive web dashboard deployed live on Render with dynamic Chart.js visualizations and retention scorecards."
+      ],
+      "images": [
+        {
+          "src": "/projects/churn/Telecom Churn.png",
+          "caption": "Executive Metrics Dashboard & Customer Retention Scorecard"
+        },
+        {
+          "src": "/projects/churn/Telecom Churn 2.png",
+          "caption": "Feature Importance & Behavioral Churn Risk Distribution"
+        }
       ]
     },
     {
       "id": "proj-fraudlens-360",
-      "name": "FraudLens 360 – Transaction Fraud Intelligence Dashboard",
+      "name": "FraudLens 360 \u2013 Transaction Fraud Intelligence Dashboard",
       "createdAt": "2025-05-18T14:00:00Z",
       "url": "https://github.com/shayan-codes-405/FraudLens-360-Transaction-Fraud-Intelligence-Dashboard-.git",
+      "live_url": null,
+      "github_url": "https://github.com/shayan-codes-405/FraudLens-360-Transaction-Fraud-Intelligence-Dashboard-.git",
+      "category": "bi",
       "description": "End-to-end Power BI analytics solution analyzing 20,000+ bank transactions to detect fraud patterns, monitor customer behavior, and implement dynamic DAX measures in a Star Schema data model across 4 interactive executive dashboards.",
+      "detailed_description": "FraudLens 360 is an enterprise Business Intelligence solution for financial fraud surveillance. Built on 20,000+ transaction records, it empowers fraud analysts to monitor suspicious merchant transactions, geographic velocity spikes, and high-risk transfer channels with interactive visual slicers.",
       "isFork": false,
       "languages": [
         {
@@ -106,14 +255,38 @@
           "name": "Star Schema",
           "iconifyClass": "simple-icons:databricks"
         }
+      ],
+      "highlights": [
+        "Structured an optimized Star Schema data model in Power BI with Fact and Dimension table relationships.",
+        "Crafted advanced DAX measures for period-over-period fraud rates, risk index scores, and total loss totals.",
+        "Integrated multi-dimensional slicers filtering by merchant category, geographical region, and account risk band.",
+        "Designed 4 interactive reporting dashboards facilitating rapid investigation of anomalous transfer spikes."
+      ],
+      "images": [
+        {
+          "src": "/projects/fraudlens/FraudLens UI 1.png",
+          "caption": "Executive Risk Overview & Geographic Fraud Distribution"
+        },
+        {
+          "src": "/projects/fraudlens/FraudLens UI 2.png",
+          "caption": "Merchant Category Fraud Spike & Risk Ratio Analytics"
+        },
+        {
+          "src": "/projects/fraudlens/FraudLens Flow.png",
+          "caption": "Star Schema Relational Data Architecture"
+        }
       ]
     },
     {
       "id": "proj-easyinvoice-java",
-      "name": "EasyInvoice Pro – Java Desktop Billing Engine",
+      "name": "EasyInvoice Pro \u2013 Java Desktop Billing Engine",
       "createdAt": "2025-07-10T09:00:00Z",
       "url": "https://github.com/shayan-codes-405/EasyInvoice-Pro.git",
-      "description": "Comprehensive Java desktop billing application built using Java Swing, AWT components, and JDBC connectivity for high-speed offline store inventory and invoice generation.",
+      "live_url": null,
+      "github_url": "https://github.com/shayan-codes-405/EasyInvoice-Pro.git",
+      "category": "software",
+      "description": "High-performance Java desktop billing system built with Java Swing, AWT, and MySQL via JDBC for offline retail store point-of-sale operations and automated invoice generation.",
+      "detailed_description": "A standalone desktop retail billing application engineered in Java using Swing and AWT for offline point-of-sale operations. Provides instantaneous item cart lookups, discount logic, dynamic receipt rendering, and direct database transactions via JDBC.",
       "isFork": false,
       "languages": [
         {
@@ -125,8 +298,32 @@
           "iconifyClass": "logos-java"
         },
         {
+          "name": "MySQL",
+          "iconifyClass": "simple-icons:mysql"
+        },
+        {
           "name": "JDBC",
           "iconifyClass": "simple-icons:mysql"
+        }
+      ],
+      "highlights": [
+        "Constructed a responsive desktop cashier interface in Java Swing with keyboard-first shortcuts.",
+        "Engineered automatic tax percentage and discount mapping with live subtotal updates.",
+        "Integrated transactional stock decrement logic executed over normalized MySQL tables.",
+        "Implemented customizable receipt and invoice formatting with print spooler integration."
+      ],
+      "images": [
+        {
+          "src": "/projects/hisabkitab/Java UI.png",
+          "caption": "Point-of-Sale Billing Terminal & Cashier Interface"
+        },
+        {
+          "src": "/projects/hisabkitab/Java Code.png",
+          "caption": "Java Swing Architecture & Event Dispatch Threading"
+        },
+        {
+          "src": "/projects/hisabkitab/Java Flow.png",
+          "caption": "Relational POS Database Schema & Transaction Flow"
         }
       ]
     },
@@ -135,7 +332,11 @@
       "name": "Transaction Fraud Intelligence (Excel BI Dashboard)",
       "createdAt": "2025-04-10T11:00:00Z",
       "url": "https://github.com/shayan-codes-405/Transaction-Fraud-Intelligence-Dashboard-.git",
+      "live_url": null,
+      "github_url": "https://github.com/shayan-codes-405/Transaction-Fraud-Intelligence-Dashboard-.git",
+      "category": "bi",
       "description": "Financial transaction intelligence dashboard created in Microsoft Excel using advanced pivot tables, dynamic KPI filters, and statistical anomaly indicators.",
+      "detailed_description": "Interactive Excel Business Intelligence dashboard engineered for financial crime operations teams. Combines advanced formula modeling, multi-layered PivotTables, and timeline slicers to uncover transaction anomalies and quantify risk exposures across transaction channels.",
       "isFork": false,
       "languages": [
         {
@@ -146,6 +347,25 @@
           "name": "Analytics",
           "iconifyClass": "simple-icons:chartdotjs"
         }
+      ],
+      "highlights": [
+        "Built automated executive KPI scorecards monitoring flagged volumes and total at-risk capital.",
+        "Created interactive timeline slicers and channel filters for dynamic drill-down investigation.",
+        "Modeled device risk and anomalous transfer matrix to rapidly isolate suspect accounts."
+      ],
+      "images": [
+        {
+          "src": "/projects/excel/Excel 1.png",
+          "caption": "Executive Summary & Fraud Key Performance Indicators"
+        },
+        {
+          "src": "/projects/excel/Excel 2.png",
+          "caption": "Dynamic Pivot Tables & Multi-Channel Transaction Slicers"
+        },
+        {
+          "src": "/projects/excel/Excel 3.png",
+          "caption": "Device Risk Matrix & Anomalous Transfer Flags"
+        }
       ]
     },
     {
@@ -153,7 +373,11 @@
       "name": "Bank Transaction Python EDA & Statistical Analysis",
       "createdAt": "2025-03-05T08:00:00Z",
       "url": "https://github.com/shayan-codes-405/Bank-Transaction-Data-Analysis-Using-Python.git",
+      "live_url": null,
+      "github_url": "https://github.com/shayan-codes-405/Bank-Transaction-Data-Analysis-Using-Python.git",
+      "category": "data",
       "description": "Deep exploratory data analysis on banking transaction patterns using Python, Pandas, Seaborn, and Matplotlib to uncover transaction velocity trends and risk metrics.",
+      "detailed_description": "End-to-end Python data science analysis on banking transaction logs. Utilizes the full Python data science stack to clean messy records, extract statistical distributions, and correlate demographic attributes with high-velocity transactional behaviors.",
       "isFork": false,
       "languages": [
         {
@@ -168,6 +392,25 @@
           "name": "Matplotlib",
           "iconifyClass": "logos-python"
         }
+      ],
+      "highlights": [
+        "Automated data hygiene, missing value handling, and datetime feature extraction with Pandas.",
+        "Generated correlation heatmaps, box plots, and spending histograms using Seaborn.",
+        "Identified demographic spending habits and transactional velocity patterns to inform customer segmentation."
+      ],
+      "images": [
+        {
+          "src": "/projects/bank/Bank 1.png",
+          "caption": "Customer Spending Distributions & Demographic Profiles"
+        },
+        {
+          "src": "/projects/bank/Bank 2.png",
+          "caption": "Statistical Correlation Matrix & Feature Interdependence"
+        },
+        {
+          "src": "/projects/bank/Bank 3.png",
+          "caption": "Time-Series Transaction Velocity & Spending Trends"
+        }
       ]
     },
     {
@@ -175,7 +418,11 @@
       "name": "ECOGROW Sustainable Agriculture Platform",
       "createdAt": "2024-11-12T16:00:00Z",
       "url": "https://github.com/shayan-codes-405/ECOGROW.git",
+      "live_url": null,
+      "github_url": "https://github.com/shayan-codes-405/ECOGROW.git",
+      "category": "web",
       "description": "Modern responsive web portal focused on sustainable agriculture practices, ecological monitoring, and farmer community resources with clean responsive user interface.",
+      "detailed_description": "ECOGROW is a responsive community web platform created to foster environmental conservation, coordinate community tree plantation initiatives, and promote sustainable agriculture education through interactive resources.",
       "isFork": false,
       "languages": [
         {
@@ -189,6 +436,25 @@
         {
           "name": "JavaScript",
           "iconifyClass": "logos-javascript"
+        }
+      ],
+      "highlights": [
+        "Handcrafted responsive UI built from scratch using clean CSS Grid and Flexbox layouts.",
+        "Engineered client-side JavaScript form validation for secure volunteer and community signups.",
+        "Optimized for high accessibility and seamless performance across mobile, tablet, and desktop screens."
+      ],
+      "images": [
+        {
+          "src": "/projects/ecogrow/EcoGrow 1.png",
+          "caption": "ECOGROW Environmental Conservation Web Portal"
+        },
+        {
+          "src": "/projects/ecogrow/EcoGrow 2.png",
+          "caption": "Tree Plantation Campaigns & Community Initiatives"
+        },
+        {
+          "src": "/projects/ecogrow/EcoGrow 3.png",
+          "caption": "Community Volunteer Onboarding & Registration Form"
         }
       ]
     }
