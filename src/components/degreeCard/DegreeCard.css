@@ -20,14 +20,28 @@
 }
 
 .card-img {
-  width: 200px;
-  height: auto;
+  width: 160px;
+  height: 160px;
+  min-width: 160px;
+  min-height: 160px;
   border-radius: 50%;
-  padding: 10px;
-  border: 1px solid #d9dbdf;
-  /* background-color: #6c63ff; */
-  /* background: transparent; */
-  box-shadow: 5px 5px 5px #d9dbdf;
+  padding: 12px;
+  border: 2px solid #e2e8f0;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
 }
 
 .body-header {
@@ -131,7 +145,12 @@
   }
 
   .card-img {
-    width: 200px;
+    width: 130px;
+    height: 130px;
+    min-width: 130px;
+    min-height: 130px;
+    margin-right: 0;
+    margin-bottom: 20px;
   }
 
   .card-body {

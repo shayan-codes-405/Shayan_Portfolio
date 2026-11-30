@@ -8,6 +8,7 @@ import Projects from "../pages/projects/Projects";
 import { settings } from "../portfolio.js";
 import Error404 from "../pages/errors/error404/Error";
 import ResumePage from "../pages/resume/Resume.js";
+import CertificationsComponent from "../pages/certifications/CertificationsComponent";
 
 export default class Main extends Component {
   componentDidMount() {
@@ -56,6 +57,12 @@ export default class Main extends Component {
             path="/education"
             render={(props) => (
               <Education {...props} theme={this.props.theme} />
+            )}
+          />
+          <Route
+            path="/certifications"
+            render={(props) => (
+              <CertificationsComponent {...props} theme={this.props.theme} />
             )}
           />
           <Route

@@ -1,28 +1,40 @@
 .certs-header {
   font-size: 40px;
-  line-height: 1.1;
-  font-family: "Google Sans Regular";
+  line-height: 1.2;
+  font-family: "Google Sans Bold", sans-serif;
   text-align: center;
+  margin-bottom: 8px;
+}
+
+.certs-header-subtitle {
+  font-size: 17px;
+  font-family: "Google Sans Regular", sans-serif;
+  text-align: center;
+  margin-bottom: 35px;
 }
 
 .certs-body-div {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 28px;
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 40px;
 }
 
 @media (max-width: 1380px) {
   .certs-header {
-    font-size: 35px;
+    font-size: 36px;
   }
 }
 
 @media (max-width: 768px) {
-  .certs-body-div {
-    flex-direction: column;
+  .certs-header {
+    font-size: 28px;
   }
 
-  .certs-header {
-    font-size: 30px;
+  .certs-body-div {
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
 }

@@ -242,7 +242,7 @@ const degrees = {
     {
       title: "Narayana School",
       subtitle: "Intermediate (Class 12 - Senior Secondary)",
-      logo_path: "Narayana_Schools_Logo.jpg",
+      logo_path: "Narayana_Schools_Logo_square.png",
       alt_name: "Narayana School",
       duration: "Mar 2022 – Mar 2023",
       descriptions: [
@@ -254,7 +254,7 @@ const degrees = {
     {
       title: "Narayana School",
       subtitle: "Matriculation (Class 10 - Secondary Education)",
-      logo_path: "Narayana_Schools_Logo.jpg",
+      logo_path: "Narayana_Schools_Logo_square.png",
       alt_name: "Narayana School",
       duration: "Mar 2019 – Mar 2020",
       descriptions: [

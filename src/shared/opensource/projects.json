@@ -1,11 +1,71 @@
 {
   "data": [
     {
+      "id": "proj-hisabkitab",
+      "name": "HisabKitab – Multi-Branch Retail ERP & Automated Invoicing Engine",
+      "createdAt": "2026-11-01T10:00:00Z",
+      "url": "https://github.com/shayan-codes-405/EasyInvoice-Pro.git",
+      "description": "Enterprise retail operating platform supporting multi-tenant store isolation across diverse commercial trades to eliminate counter checkout delays and stock reconciliation errors. Automated wholesale-to-retail stock reconciliation, GST compliance, on-the-fly vector A4 PDF invoice generation, and real-time revenue analytics via Chart.js.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "simple-icons:fastapi"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "logos-react"
+        },
+        {
+          "name": "MongoDB",
+          "iconifyClass": "simple-icons:mongodb"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "logos-docker-icon"
+        }
+      ]
+    },
+    {
+      "id": "proj-agrobuddy",
+      "name": "AgroBuddy – Mandi-to-Market Supply Chain Optimizer",
+      "createdAt": "2026-09-25T10:00:00Z",
+      "url": "https://agro-buddy-psi.vercel.app/",
+      "description": "Architected an end-to-end agricultural supply chain intelligence platform unifying 60,000+ cleaned mandi records, DuckDB in-memory OLAP engine, Scikit-learn risk modeling, and LangGraph agentic decision copilot powered by Groq Llama-3.3-70B with dynamic Apache ECharts visual generation.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "DuckDB",
+          "iconifyClass": "simple-icons:duckdb"
+        },
+        {
+          "name": "LangGraph",
+          "iconifyClass": "simple-icons:langchain"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "simple-icons:fastapi"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "logos-react"
+        }
+      ]
+    },
+    {
       "id": "proj-telecom-churn",
       "name": "Telecom Customer Churn Prediction & Retention Analytics",
       "createdAt": "2026-07-15T12:00:00Z",
       "url": "https://telco-churn-70pb.onrender.com/",
-      "description": "Modeled a machine learning classification pipeline using Random Forest across 4,250 subscriber records and 20 behavioral features, achieving 91.4% ROC-AUC score to preemptively identify at-risk accounts. Deployed live on Render with Chart.js analytics.",
+      "description": "Modeled a machine learning classification pipeline using Random Forest across 4,250 subscriber records and 20 behavioral features, achieving 91.4% ROC-AUC score to preemptively identify at-risk accounts. Deployed live on Render with Chart.js analytics and retention KPIs.",
       "isFork": false,
       "languages": [
         {
@@ -27,37 +87,11 @@
       ]
     },
     {
-      "id": "proj-easyinvoice-pro",
-      "name": "EasyInvoice Pro - Multi-Branch Retail ERP & Invoicing Engine",
-      "createdAt": "2026-09-10T09:00:00Z",
-      "url": "https://github.com/shayan-codes-405/EasyInvoice-Pro.git",
-      "description": "Enterprise retail operating platform supporting automated wholesale-to-retail stock reconciliation, GST compliance, on-the-fly vector A4 PDF invoice generation, and real-time revenue visualization.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "FastAPI",
-          "iconifyClass": "simple-icons:fastapi"
-        },
-        {
-          "name": "React",
-          "iconifyClass": "logos-react"
-        },
-        {
-          "name": "MongoDB",
-          "iconifyClass": "simple-icons:mongodb"
-        }
-      ]
-    },
-    {
       "id": "proj-fraudlens-360",
-      "name": "FraudLens 360 - Transaction Fraud Intelligence Dashboard",
+      "name": "FraudLens 360 – Transaction Fraud Intelligence Dashboard",
       "createdAt": "2025-05-18T14:00:00Z",
       "url": "https://github.com/shayan-codes-405/FraudLens-360-Transaction-Fraud-Intelligence-Dashboard-.git",
-      "description": "End-to-end Power BI analytics solution analyzing 20,000+ bank transactions to detect fraud patterns, monitor customer behavior, and implement dynamic DAX measures in a Star Schema data model.",
+      "description": "End-to-end Power BI analytics solution analyzing 20,000+ bank transactions to detect fraud patterns, monitor customer behavior, and implement dynamic DAX measures in a Star Schema data model across 4 interactive executive dashboards.",
       "isFork": false,
       "languages": [
         {
@@ -69,34 +103,30 @@
           "iconifyClass": "simple-icons:microsoftexcel"
         },
         {
-          "name": "Data Modeling",
+          "name": "Star Schema",
           "iconifyClass": "simple-icons:databricks"
         }
       ]
     },
     {
-      "id": "proj-agrobuddy",
-      "name": "AgroBuddy – Mandi-to-Market Supply Chain Optimizer",
-      "createdAt": "2026-09-20T10:00:00Z",
-      "url": "https://github.com/shayan-codes-405/Agrobuddy",
-      "description": "Architected an end-to-end agricultural supply chain intelligence platform unifying 60,000+ cleaned mandi records, DuckDB in-memory OLAP engine, Scikit-learn risk modeling, and LangGraph agentic decision copilot.",
+      "id": "proj-easyinvoice-java",
+      "name": "EasyInvoice Pro – Java Desktop Billing Engine",
+      "createdAt": "2025-07-10T09:00:00Z",
+      "url": "https://github.com/shayan-codes-405/EasyInvoice-Pro.git",
+      "description": "Comprehensive Java desktop billing application built using Java Swing, AWT components, and JDBC connectivity for high-speed offline store inventory and invoice generation.",
       "isFork": false,
       "languages": [
         {
-          "name": "Python",
-          "iconifyClass": "logos-python"
+          "name": "Java",
+          "iconifyClass": "logos-java"
         },
         {
-          "name": "DuckDB",
-          "iconifyClass": "simple-icons:duckdb"
+          "name": "Swing / AWT",
+          "iconifyClass": "logos-java"
         },
         {
-          "name": "FastAPI",
-          "iconifyClass": "simple-icons:fastapi"
-        },
-        {
-          "name": "React",
-          "iconifyClass": "logos-react"
+          "name": "JDBC",
+          "iconifyClass": "simple-icons:mysql"
         }
       ]
     },
@@ -105,7 +135,7 @@
       "name": "Transaction Fraud Intelligence (Excel BI Dashboard)",
       "createdAt": "2025-04-10T11:00:00Z",
       "url": "https://github.com/shayan-codes-405/Transaction-Fraud-Intelligence-Dashboard-.git",
-      "description": "Comprehensive financial transaction intelligence dashboard created in Microsoft Excel using advanced pivot tables, dynamic KPI filters, and statistical anomaly indicators.",
+      "description": "Financial transaction intelligence dashboard created in Microsoft Excel using advanced pivot tables, dynamic KPI filters, and statistical anomaly indicators.",
       "isFork": false,
       "languages": [
         {
@@ -145,7 +175,7 @@
       "name": "ECOGROW Sustainable Agriculture Platform",
       "createdAt": "2024-11-12T16:00:00Z",
       "url": "https://github.com/shayan-codes-405/ECOGROW.git",
-      "description": "Modern web platform focused on sustainable agriculture practices, ecological monitoring, and farmer community resources with clean responsive user interface.",
+      "description": "Modern responsive web portal focused on sustainable agriculture practices, ecological monitoring, and farmer community resources with clean responsive user interface.",
       "isFork": false,
       "languages": [
         {

@@ -9,6 +9,7 @@ import AddressImg from "./AddressImg";
 import { Fade } from "react-reveal";
 import "./ContactComponent.css";
 import { contactPageData } from "../../portfolio.js";
+import emailjs from "@emailjs/browser";
 
 const ContactData = contactPageData.contactSection;
 const blogSection = contactPageData.blogSection;
@@ -24,19 +25,51 @@ class Contact extends Component {
       subject: "",
       message: "",
       sent: false,
+      isSending: false,
+      errorMessage: null,
     };
   }
 
   handleSubmit = (e) => {
     e.preventDefault();
+    this.setState({ isSending: true, errorMessage: null });
     const { name, email, subject, message } = this.state;
-    const mailtoUrl = `mailto:shayanakhtar405@gmail.com?subject=${encodeURIComponent(
-      subject || "Message from Portfolio"
-    )}&body=${encodeURIComponent(
-      `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
-    )}`;
-    window.location.href = mailtoUrl;
-    this.setState({ sent: true });
+
+    const templateParams = {
+      from_name: name,
+      from_email: email,
+      subject: subject || "Message from Portfolio",
+      message: message,
+      to_email: "shayanakhtar405@gmail.com",
+    };
+
+    emailjs
+      .send(
+        "service_bscsxgb",
+        "template_trd7opx",
+        templateParams,
+        "kCaNXdADA_YXV_lzo"
+      )
+      .then(
+        () => {
+          this.setState({
+            sent: true,
+            isSending: false,
+            name: "",
+            email: "",
+            subject: "",
+            message: "",
+          });
+        },
+        (error) => {
+          console.error("EmailJS Error:", error);
+          this.setState({
+            isSending: false,
+            errorMessage:
+              "Failed to send message via EmailJS. Please write directly to shayanakhtar405@gmail.com.",
+          });
+        }
+      );
   };
 
   handleChange = (e) => {
@@ -281,6 +314,7 @@ class Contact extends Component {
                 <div style={{ textAlign: "center" }}>
                   <button
                     type="submit"
+                    disabled={this.state.isSending}
                     style={{
                       backgroundColor: theme.accentColor || "#1F70C1",
                       color: "#FFFFFF",
@@ -289,15 +323,37 @@ class Contact extends Component {
                       fontSize: "16px",
                       fontWeight: "bold",
                       borderRadius: "8px",
-                      cursor: "pointer",
+                      cursor: this.state.isSending ? "not-allowed" : "pointer",
+                      opacity: this.state.isSending ? 0.7 : 1,
                       transition: "all 0.3s ease",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "8px",
                     }}
                   >
-                    Send Message <span role="img" aria-label="envelope">✉️</span>
+                    {this.state.isSending ? (
+                      <>
+                        <i className="fas fa-spinner fa-spin"></i>
+                        <span>Sending...</span>
+                      </>
+                    ) : (
+                      <>
+                        <span>Send Message</span>
+                        <span role="img" aria-label="envelope">✉️</span>
+                      </>
+                    )}
                   </button>
                   {this.state.sent && (
-                    <p style={{ color: "#28a745", marginTop: "15px", fontWeight: "bold" }}>
-                      Thank you! Your email client has been launched with your message.
+                    <div style={{ marginTop: "18px", padding: "12px 20px", borderRadius: "8px", backgroundColor: "rgba(16, 185, 129, 0.12)", border: "1px solid #10b981", display: "inline-block" }}>
+                      <p style={{ color: "#10b981", margin: 0, fontWeight: "600", fontSize: "15px" }}>
+                        <i className="fas fa-check-circle" style={{ marginRight: "8px" }}></i>
+                        Message sent successfully! Shayan will get back to you shortly.
+                      </p>
+                    </div>
+                  )}
+                  {this.state.errorMessage && (
+                    <p style={{ color: "#ef4444", marginTop: "15px", fontWeight: "600" }}>
+                      {this.state.errorMessage}
                     </p>
                   )}
                 </div>

@@ -14,6 +14,9 @@ class Certifications extends Component {
             <h1 className="certs-header" style={{ color: theme.text }}>
               Certifications
             </h1>
+            <p className="certs-header-subtitle" style={{ color: theme.secondaryText }}>
+              Verified technical credentials, hackathon honors, and datathon achievements
+            </p>
           </Fade>
         </div>
         <div className="certs-body-div">
