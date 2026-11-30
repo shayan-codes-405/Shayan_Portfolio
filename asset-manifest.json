@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.8d5c2399.chunk.css",
-    "main.js": "/static/js/main.109fed73.chunk.js",
-    "main.js.map": "/static/js/main.109fed73.chunk.js.map",
+    "main.css": "/static/css/main.06a08f41.chunk.css",
+    "main.js": "/static/js/main.eda9e646.chunk.js",
+    "main.js.map": "/static/js/main.eda9e646.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.2781e2dc.js",
     "runtime-main.js.map": "/static/js/runtime-main.2781e2dc.js.map",
-    "static/js/2.a7ad932c.chunk.js": "/static/js/2.a7ad932c.chunk.js",
-    "static/js/2.a7ad932c.chunk.js.map": "/static/js/2.a7ad932c.chunk.js.map",
+    "static/js/2.e2bbf1c1.chunk.js": "/static/js/2.e2bbf1c1.chunk.js",
+    "static/js/2.e2bbf1c1.chunk.js.map": "/static/js/2.e2bbf1c1.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.26552f2cf0aa485290b9979036f2ced7.js": "/precache-manifest.26552f2cf0aa485290b9979036f2ced7.js",
+    "precache-manifest.60061bd98cdf0550f3611b4762bfdcc5.js": "/precache-manifest.60061bd98cdf0550f3611b4762bfdcc5.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/main.8d5c2399.chunk.css.map": "/static/css/main.8d5c2399.chunk.css.map",
+    "static/css/main.06a08f41.chunk.css.map": "/static/css/main.06a08f41.chunk.css.map",
     "static/media/AI Chatbot 2.png": "/static/media/AI Chatbot 2.679d8ea2.png",
     "static/media/AI Chatbot 3.png": "/static/media/AI Chatbot 3.acae1b55.png",
     "static/media/index.css": "/static/media/Montserrat-Regular.ee653992.ttf",
@@ -93,8 +93,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.2781e2dc.js",
-    "static/js/2.a7ad932c.chunk.js",
-    "static/css/main.8d5c2399.chunk.css",
-    "static/js/main.109fed73.chunk.js"
+    "static/js/2.e2bbf1c1.chunk.js",
+    "static/css/main.06a08f41.chunk.css",
+    "static/js/main.eda9e646.chunk.js"
   ]
 }
