@@ -1,19 +1,19 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "7a7ef179176a26452add87243eb1b8e2",
+    "revision": "6335ddca9d106f9954cac48c062a2938",
     "url": "/index.html"
   },
   {
-    "revision": "375f31a53267757758e9",
-    "url": "/static/css/main.49037029.chunk.css"
+    "revision": "8adf11939a474d321622",
+    "url": "/static/css/main.8d5c2399.chunk.css"
   },
   {
-    "revision": "5c6f6a089abc0c6b4b4f",
-    "url": "/static/js/2.15947e21.chunk.js"
+    "revision": "13f9f00a084b2dbd34eb",
+    "url": "/static/js/2.a7ad932c.chunk.js"
   },
   {
-    "revision": "375f31a53267757758e9",
-    "url": "/static/js/main.1f31c760.chunk.js"
+    "revision": "8adf11939a474d321622",
+    "url": "/static/js/main.109fed73.chunk.js"
   },
   {
     "revision": "f4163cc1361175add5e6",
@@ -44,8 +44,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/Bank 2.8e5b4ac4.png"
   },
   {
-    "revision": "18739aca3aed59ee43a2f163eccc8709",
-    "url": "/static/media/Binary Blitz Hackathon _page-0001.18739aca.jpg"
+    "revision": "1d0929d5e2a3c06b4310a348dd40a715",
+    "url": "/static/media/Binary Blitz Hackathon _page-0001.1d0929d5.jpg"
   },
   {
     "revision": "882dffff882fe8267eee8bb7830febec",
@@ -160,6 +160,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/Narayana_Schools_Logo.608a63d3.jpg"
   },
   {
+    "revision": "bce17fcec2c758abe20f77396a80aade",
+    "url": "/static/media/Narayana_Schools_Logo_square.bce17fce.png"
+  },
+  {
     "revision": "4ad4bbd20f05e1810d7665b3ea70c4b1",
     "url": "/static/media/PYDEBUG CODE.4ad4bbd2.png"
   },
@@ -168,8 +172,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/PYDEBUG UI.6a73f770.png"
   },
   {
-    "revision": "5bd76fbc54df3341273fd775df3b3bf8",
-    "url": "/static/media/Privacy and Security in Online Social Media_page-0001.5bd76fbc.jpg"
+    "revision": "6f3e5b4509f3a2fd85471ec3a5986164",
+    "url": "/static/media/Privacy and Security in Online Social Media_page-0001.6f3e5b45.jpg"
   },
   {
     "revision": "ea2197c3d5bbf0d838ba57b6dfec4011",
