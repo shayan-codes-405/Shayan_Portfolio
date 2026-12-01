@@ -6,6 +6,10 @@ class DegreeCard extends Component {
   render() {
     const degree = this.props.degree;
     const theme = this.props.theme;
+    const hasBodyContent =
+      (degree.descriptions && degree.descriptions.length > 0) ||
+      Boolean(degree.website_link);
+
     return (
       <div className="degree-card">
         {degree.logo_path && (
@@ -29,7 +33,7 @@ class DegreeCard extends Component {
             style={{ width: degree.logo_path ? "90%" : "100%" }}
           >
             <div
-              className="body-header"
+              className={`body-header ${!hasBodyContent ? "body-header-only" : ""}`}
               style={{ backgroundColor: theme.headerColor }}
             >
               <div className="body-header-title">
@@ -41,36 +45,43 @@ class DegreeCard extends Component {
                 </h3>
               </div>
               <div className="body-header-duration">
+                {degree.location && (
+                  <p className="degree-location" style={{ color: theme.text }}>
+                    {degree.location}
+                  </p>
+                )}
                 <h3 className="duration" style={{ color: theme.text }}>
                   {degree.duration}
                 </h3>
               </div>
             </div>
-            <div className="body-content">
-              {degree.descriptions.map((sentence, idx) => {
-                return (
-                  <p key={idx} className="content-list" style={{ color: theme.text }}>
-                    {sentence}
-                  </p>
-                );
-              })}
-              {degree.website_link && (
-                <a
-                  href={degree.website_link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <div
-                    className="visit-btn"
-                    style={{ backgroundColor: theme.headerColor }}
-                  >
-                    <p className="btn" style={{ color: theme.text }}>
-                      Visit Website
+            {hasBodyContent && (
+              <div className="body-content">
+                {degree.descriptions.map((sentence, idx) => {
+                  return (
+                    <p key={idx} className="content-list" style={{ color: theme.text }}>
+                      {sentence}
                     </p>
-                  </div>
-                </a>
-              )}
-            </div>
+                  );
+                })}
+                {degree.website_link && (
+                  <a
+                    href={degree.website_link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div
+                      className="visit-btn"
+                      style={{ backgroundColor: theme.headerColor }}
+                    >
+                      <p className="btn" style={{ color: theme.text }}>
+                        Visit Website
+                      </p>
+                    </div>
+                  </a>
+                )}
+              </div>
+            )}
           </div>
         </Fade>
       </div>

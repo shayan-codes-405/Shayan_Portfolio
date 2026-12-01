@@ -3,20 +3,20 @@
   width: 100%;
   justify-content: center;
   align-items: center;
+  margin-bottom: 24px;
 }
 
 .card-title {
   font-family: "Google Sans Medium";
   font-size: 23px;
-  /* color: #000000; */
+  margin: 0;
 }
 
 .card-subtitle {
   font-family: "Google Sans Medium";
   font-size: 18px;
-  /* color: #000000; */
   margin-top: 7px;
-  margin-bottom: 5px;
+  margin-bottom: 0;
 }
 
 .card-img {
@@ -47,26 +47,41 @@
 .body-header {
   max-width: inherit;
   display: flex;
-  /* width: 100%; */
-  /* background-color:#6c63ff99; */
+  justify-content: space-between;
+  align-items: center;
   border-radius: 7px 7px 0px 0px;
-  padding: 10px;
+  padding: 16px 20px;
+}
+
+.body-header-only {
+  border-radius: 10px;
 }
 
 .body-header-title {
   align-items: flex-start;
-  width: 80%;
+  width: 75%;
 }
 
 .body-header-duration {
-  width: 20%;
+  width: 25%;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
 }
+
+.degree-location {
+  font-family: "Google Sans Medium";
+  font-size: 15px;
+  margin: 0 0 4px 0;
+  opacity: 0.9;
+}
+
 .duration {
   font-family: "Google Sans Regular";
-  font-size: 16px;
-  /* color: #212121; */
-  padding-right: 10px;
-  float: right;
+  font-size: 15px;
+  margin: 0;
 }
 
 .body-content {
@@ -86,13 +101,11 @@
 }
 
 .card-body {
-  /* background-color: #00FF00; */
-  border-bottom: 1px solid #d9dbdf;
-  border-left: 1px solid #d9dbdf;
-  border-right: 1px solid #d9dbdf;
-  border-radius: 7px;
+  border: 1px solid #d9dbdf;
+  border-radius: 10px;
   margin: 10px;
-  box-shadow: 5px 5px 5px #d9dbdf;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
 }
 
 .visit-btn {
@@ -126,6 +139,7 @@
 
   .body-header {
     flex-direction: column;
+    align-items: flex-start;
   }
 
   .body-header-title {
@@ -134,14 +148,15 @@
 
   .body-header-duration {
     padding: 0;
-    margin: 0;
+    margin: 10px 0 0 0;
     width: 100%;
+    text-align: left;
+    align-items: flex-start;
   }
 
   .duration {
     padding: 0px;
     margin: 0px;
-    float: left;
   }
 
   .card-img {
