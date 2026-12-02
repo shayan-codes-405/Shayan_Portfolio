@@ -370,7 +370,7 @@ const contactPageData = {
     postalCode: "144411",
     streetAddress: "Lovely Professional University",
     avatar_image_path: "address_image.svg",
-    location_map_link: "https://maps.google.com/?q=Lovely+Professional+University",
+    location_map_link: "",
   },
   phoneSection: {
     title: "Phone",
