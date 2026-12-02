@@ -62,9 +62,9 @@ const skills = {
       title: "Data Science & Machine Learning",
       fileName: "DataScienceImg",
       skills: [
-        "⚡ Building predictive models and machine learning classification pipelines using Scikit-learn.",
-        "⚡ Performing exploratory data analysis, feature engineering, and statistical modeling with Pandas, NumPy, Seaborn, and Matplotlib.",
-        "⚡ Formulating analytics pipelines to detect behavioral patterns, business KPIs, and churn triggers.",
+        "Building predictive models and machine learning classification pipelines using Scikit-learn.",
+        "Performing exploratory data analysis, feature engineering, and statistical modeling with Pandas, NumPy, Seaborn, and Matplotlib.",
+        "Formulating analytics pipelines to detect behavioral patterns, business KPIs, and churn triggers.",
       ],
       softwareSkills: [
         {
@@ -104,9 +104,9 @@ const skills = {
       title: "Core Development & Databases",
       fileName: "FullStackImg",
       skills: [
-        "⚡ Developing desktop and GUI applications using Java, Object-Oriented Programming (OOP), and JDBC connectivity.",
-        "⚡ Designing relational and document database schemas, managing queries and transactions with MySQL and MongoDB.",
-        "⚡ Building responsive web pages using modern HTML5 and CSS3 styling.",
+        "Developing desktop and GUI applications using Java, Object-Oriented Programming (OOP), and JDBC connectivity.",
+        "Designing relational and document database schemas, managing queries and transactions with MySQL and MongoDB.",
+        "Building responsive web pages using modern HTML5 and CSS3 styling.",
       ],
       softwareSkills: [
         {
@@ -150,9 +150,9 @@ const skills = {
       title: "Tools, Platforms & Analytics",
       fileName: "CloudInfraImg",
       skills: [
-        "⚡ Creating dynamic business intelligence dashboards, DAX measures, and Star Schema data models in Power BI and Microsoft Excel.",
-        "⚡ Utilizing Git and GitHub for collaborative version control, code tracking, and project management.",
-        "⚡ Developing with modern IDEs including Visual Studio Code and IntelliJ IDEA for rapid debugging and development.",
+        "Creating dynamic business intelligence dashboards, DAX measures, and Star Schema data models in Power BI and Microsoft Excel.",
+        "Utilizing Git and GitHub for collaborative version control, code tracking, and project management.",
+        "Developing with modern IDEs including Visual Studio Code and IntelliJ IDEA for rapid debugging and development.",
       ],
       softwareSkills: [
         {

@@ -6,7 +6,7 @@ class ProjectModal extends Component {
     super(props);
     this.state = {
       activeSlide: 0,
-      autoPlay: false,
+      autoPlay: true,
     };
     this.timer = null;
   }
@@ -14,6 +14,10 @@ class ProjectModal extends Component {
   componentDidMount() {
     document.addEventListener("keydown", this.handleKeyDown);
     document.body.style.overflow = "hidden";
+    const { project } = this.props;
+    if (project && project.images && project.images.length > 1) {
+      this.timer = setInterval(this.nextSlide, 2800);
+    }
   }
 
   componentWillUnmount() {

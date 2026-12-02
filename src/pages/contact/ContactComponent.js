@@ -345,7 +345,6 @@ class Contact extends Component {
                     ) : (
                       <>
                         <span>Send Message</span>
-                        <span role="img" aria-label="envelope">✉️</span>
                       </>
                     )}
                   </button>

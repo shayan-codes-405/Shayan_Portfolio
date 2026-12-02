@@ -56,7 +56,17 @@
   border-radius: 6px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
   transition: transform 0.35s ease;
+  animation: slideImageFade 0.45s ease-in-out;
   display: block;
+}
+
+@keyframes slideImageFade {
+  from {
+    opacity: 0.35;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 .repo-card-div:hover .repo-thumbnail-img {
@@ -97,17 +107,6 @@
   align-items: center;
   gap: 8px;
   margin-bottom: 12px;
-}
-
-.repo-slide-count-badge {
-  display: inline-flex;
-  align-items: center;
-  font-family: "Google Sans Medium", sans-serif;
-  font-size: 11.5px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 14px;
-  border: 1px solid rgba(0, 0, 0, 0.12);
 }
 
 .repo-live-badge {
@@ -160,14 +159,7 @@
 .repo-name-div {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
   margin-bottom: 10px;
-}
-
-.repo-icon {
-  font-size: 20px;
-  margin-top: 3px;
-  flex-shrink: 0;
 }
 
 .repo-name {
