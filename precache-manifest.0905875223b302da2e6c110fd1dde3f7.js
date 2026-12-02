@@ -1,10 +1,10 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "377cc50d5f3e17b493017b86e5bb8a70",
+    "revision": "6e1e433e4f714989ec25d753a73ae4ec",
     "url": "/index.html"
   },
   {
-    "revision": "ad758c76e2f3c87340fb",
+    "revision": "0fa5f7f8ccb7e54eacd1",
     "url": "/static/css/main.80d620a9.chunk.css"
   },
   {
@@ -12,8 +12,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/js/2.31f786fc.chunk.js"
   },
   {
-    "revision": "ad758c76e2f3c87340fb",
-    "url": "/static/js/main.5acd8de9.chunk.js"
+    "revision": "0fa5f7f8ccb7e54eacd1",
+    "url": "/static/js/main.7f96a485.chunk.js"
   },
   {
     "revision": "f4163cc1361175add5e6",
