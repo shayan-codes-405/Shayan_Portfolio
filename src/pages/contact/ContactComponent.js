@@ -199,11 +199,13 @@ class Contact extends Component {
             <div
               style={{
                 maxWidth: "750px",
-                margin: "80px auto 40px auto",
-                padding: "35px",
+                width: "100%",
+                boxSizing: "border-box",
+                margin: "60px auto 40px auto",
+                padding: "28px 22px",
                 borderRadius: "16px",
-                backgroundColor: theme.imageHighlight || "rgba(255,255,255,0.05)",
-                boxShadow: "0 10px 30px rgba(0,0,0,0.15)",
+                backgroundColor: theme.highlight || "rgba(255,255,255,0.05)",
+                boxShadow: "0 10px 30px rgba(0,0,0,0.12)",
                 border: `1px solid ${theme.jacketColor || "rgba(0,0,0,0.1)"}`,
               }}
             >
@@ -237,8 +239,10 @@ class Contact extends Component {
                     value={this.state.name}
                     onChange={this.handleChange}
                     style={{
-                      flex: 1,
-                      minWidth: "250px",
+                      flex: "1 1 240px",
+                      minWidth: 0,
+                      width: "100%",
+                      boxSizing: "border-box",
                       padding: "14px 18px",
                       borderRadius: "8px",
                       border: `1px solid ${theme.secondaryText}`,
@@ -256,8 +260,10 @@ class Contact extends Component {
                     value={this.state.email}
                     onChange={this.handleChange}
                     style={{
-                      flex: 1,
-                      minWidth: "250px",
+                      flex: "1 1 240px",
+                      minWidth: 0,
+                      width: "100%",
+                      boxSizing: "border-box",
                       padding: "14px 18px",
                       borderRadius: "8px",
                       border: `1px solid ${theme.secondaryText}`,

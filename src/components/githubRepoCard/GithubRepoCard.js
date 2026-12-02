@@ -40,23 +40,35 @@ export default function GithubRepoCard({ repo, theme, onSelectProject }) {
                   View Overview & Slideshow
                 </span>
               </div>
-              {images.length > 1 && (
-                <span className="repo-slide-count-badge">
-                  <i className="fas fa-layer-group" style={{ marginRight: "5px" }}></i>
-                  {images.length} Slides
-                </span>
-              )}
-              {repo.live_url && (
-                <span className="repo-live-badge">
-                  <span className="repo-pulse-dot"></span>
-                  Live Web App
-                </span>
-              )}
             </div>
           )}
 
           {/* Project Info Header */}
           <div className="repo-content-wrapper">
+            {(repo.live_url || images.length > 1) && (
+              <div className="repo-badges-row">
+                {repo.live_url && (
+                  <span className="repo-live-badge">
+                    <span className="repo-pulse-dot"></span>
+                    Live Web App
+                  </span>
+                )}
+                {images.length > 1 && (
+                  <span
+                    className="repo-slide-count-badge"
+                    style={{
+                      backgroundColor: theme.body,
+                      color: theme.text,
+                      borderColor: "rgba(0, 0, 0, 0.12)",
+                    }}
+                  >
+                    <i className="fas fa-layer-group" style={{ marginRight: "5px" }}></i>
+                    {images.length} Slides
+                  </span>
+                )}
+              </div>
+            )}
+
             <div className="repo-name-div">
               <i
                 className="fas fa-project-diagram repo-icon"
@@ -135,7 +147,7 @@ export default function GithubRepoCard({ repo, theme, onSelectProject }) {
                   style={{
                     backgroundColor: theme.body,
                     color: theme.text,
-                    border: `1px solid rgba(0,0,0,0.15)`,
+                    border: "1px solid rgba(0,0,0,0.15)",
                   }}
                 >
                   <i className="fab fa-github" style={{ marginRight: "6px" }}></i>

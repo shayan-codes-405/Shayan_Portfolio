@@ -125,14 +125,6 @@ class ProjectModal extends Component {
                     alt={currentImg.caption || project.name}
                     className="proj-modal-slide-img"
                   />
-                  {currentImg.caption && (
-                    <div className="proj-modal-slide-caption">
-                      <span>{currentImg.caption}</span>
-                      <span className="proj-modal-slide-counter">
-                        {activeSlide + 1} / {images.length}
-                      </span>
-                    </div>
-                  )}
                 </div>
 
                 {/* Slideshow Navigation Controls */}
@@ -155,6 +147,15 @@ class ProjectModal extends Component {
                   </>
                 )}
               </div>
+
+              {currentImg.caption && (
+                <div className="proj-modal-slide-caption">
+                  <span>{currentImg.caption}</span>
+                  <span className="proj-modal-slide-counter">
+                    {activeSlide + 1} / {images.length}
+                  </span>
+                </div>
+              )}
 
               {/* Slide Thumbnails / Module Tabs */}
               {images.length > 1 && (

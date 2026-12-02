@@ -35,34 +35,41 @@ class CertificationCard extends Component {
             style={{ backgroundColor: certificate.color_code || theme.imageHighlight }}
           />
 
-          <div className="cert-preview-wrapper">
-            <a href={certLink} target="_blank" rel="noopener noreferrer">
-              <img
-                className="cert-preview-img"
-                src={require(`../../assets/images/${certificate.logo_path}`)}
-                alt={certificate.alt_name}
-              />
-              <div className="cert-overlay">
-                <span className="cert-overlay-text">
-                  <i className="fas fa-search-plus" style={{ marginRight: "8px" }}></i>
-                  View Certificate
-                </span>
-              </div>
-            </a>
-            {certificate.alt_name && (
-              <span
-                className="cert-issuer-badge"
-                style={{
-                  backgroundColor: certificate.color_code || theme.imageHighlight,
-                }}
-              >
-                {certificate.alt_name}
+          <a
+            href={certLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="cert-preview-wrapper"
+            aria-label={`View ${certificate.title}`}
+          >
+            <img
+              className="cert-preview-img"
+              src={require(`../../assets/images/${certificate.logo_path}`)}
+              alt={certificate.alt_name}
+            />
+            <div className="cert-overlay">
+              <span className="cert-overlay-text">
+                <i className="fas fa-search-plus" style={{ marginRight: "8px" }}></i>
+                View Full Certificate
               </span>
-            )}
-          </div>
+            </div>
+          </a>
 
           <div className="cert-body">
             <div>
+              {certificate.alt_name && (
+                <div className="cert-meta-row">
+                  <span
+                    className="cert-issuer-badge"
+                    style={{
+                      backgroundColor: certificate.color_code || theme.imageHighlight,
+                    }}
+                  >
+                    {certificate.alt_name}
+                  </span>
+                </div>
+              )}
+
               <h2 className="cert-body-title" style={{ color: theme.text }}>
                 {certificate.title}
               </h2>

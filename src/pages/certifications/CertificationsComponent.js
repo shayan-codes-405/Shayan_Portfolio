@@ -31,7 +31,7 @@ class CertificationsComponent extends Component {
               </div>
             </div>
           </Fade>
-          <Certifications theme={theme} />
+          <Certifications theme={theme} hideHeader={true} />
         </div>
         <Footer theme={theme} />
         <TopButton theme={theme} />

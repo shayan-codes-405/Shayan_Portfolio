@@ -66,13 +66,14 @@
   font-weight: 600;
 }
 .repo-cards-div-main {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  gap: 1rem 1rem;
-  margin-left: 40px;
-  margin-right: 40px;
-  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  gap: 28px;
+  width: 100%;
+  max-width: 1320px;
+  margin: 40px auto 0 auto;
+  padding: 0 5%;
+  box-sizing: border-box;
 }
 
 @media (max-width: 1380px) {
@@ -109,9 +110,9 @@
   }
 
   .repo-cards-div-main {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    margin-left: 10px;
-    margin-right: 10px;
-    margin-top: 30px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 4%;
+    margin-top: 24px;
   }
 }

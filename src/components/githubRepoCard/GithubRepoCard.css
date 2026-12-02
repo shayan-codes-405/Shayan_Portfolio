@@ -4,11 +4,19 @@
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
   border-radius: 14px;
   cursor: pointer;
-  flex: 1 1 45%;
-  margin: 15px;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
   transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.repo-card-div > div {
+  height: 100%;
   display: flex;
   flex-direction: column;
 }
@@ -24,41 +32,46 @@
   height: 100%;
 }
 
-/* Thumbnail Banner */
+/* Thumbnail Showcase Frame (Uncropped & Clear) */
 .repo-thumbnail-wrapper {
   position: relative;
   width: 100%;
-  height: 210px;
-  background-color: #0d131f;
+  aspect-ratio: 16 / 10;
+  background-color: #0f172a;
+  padding: 12px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
   border-bottom: 1px solid rgba(0, 0, 0, 0.06);
 }
 
 .repo-thumbnail-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 0.4s ease;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  transition: transform 0.35s ease;
   display: block;
 }
 
 .repo-card-div:hover .repo-thumbnail-img {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
 
 .repo-thumbnail-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 20, 60, 0.6);
+  inset: 0;
+  background: rgba(0, 20, 60, 0.58);
   display: flex;
   align-items: center;
   justify-content: center;
   opacity: 0;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.25s ease;
   backdrop-filter: blur(2px);
 }
 
@@ -77,36 +90,37 @@
   background: rgba(0, 0, 0, 0.4);
 }
 
+/* Badges Row inside Card Body (Zero Image Overlap) */
+.repo-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
 .repo-slide-count-badge {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: rgba(0, 0, 0, 0.65);
-  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
   font-family: "Google Sans Medium", sans-serif;
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 600;
-  padding: 4px 10px;
+  padding: 3px 10px;
   border-radius: 14px;
-  backdrop-filter: blur(4px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(0, 0, 0, 0.12);
 }
 
 .repo-live-badge {
-  position: absolute;
-  bottom: 12px;
-  left: 12px;
   background: #10b981;
   color: #ffffff;
   font-family: "Google Sans Medium", sans-serif;
   font-size: 11px;
   font-weight: 700;
   padding: 3px 10px;
-  border-radius: 12px;
+  border-radius: 14px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
   letter-spacing: 0.4px;
   text-transform: uppercase;
 }
@@ -136,10 +150,11 @@
 
 /* Content */
 .repo-content-wrapper {
-  padding: 24px;
+  padding: 22px 24px 24px 24px;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
+  text-align: left;
 }
 
 .repo-name-div {
@@ -182,9 +197,11 @@
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-bottom: 18px;
-  padding-top: 8px;
-  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding-top: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
 }
 
 .repo-creation-date {
@@ -209,14 +226,15 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 8px 14px;
-  border-radius: 6px;
+  padding: 9px 14px;
+  border-radius: 7px;
   font-family: "Google Sans Medium", sans-serif;
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
   border: none;
+  box-sizing: border-box;
   transition: all 0.2s ease;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
@@ -227,20 +245,9 @@
   opacity: 0.95;
 }
 
-@media (max-width: 1200px) {
-  .repo-card-div {
-    flex: 1 1 45%;
-  }
-}
-
 @media (max-width: 768px) {
-  .repo-card-div {
-    flex: 1 1 100%;
-    margin: 12px 0;
-  }
-
-  .repo-thumbnail-wrapper {
-    height: 180px;
+  .repo-content-wrapper {
+    padding: 18px;
   }
 
   .repo-name {
@@ -250,7 +257,6 @@
   .repo-details {
     flex-direction: column;
     align-items: flex-start;
-    gap: 8px;
   }
 
   .repo-languages {
