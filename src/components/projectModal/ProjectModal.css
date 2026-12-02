@@ -36,6 +36,7 @@
   overflow-y: auto;
   display: flex;
   flex-direction: column;
+  text-align: left;
   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
 }
 
@@ -238,10 +239,12 @@
 /* Body / Details */
 .proj-modal-body {
   padding: 10px 35px 25px 35px;
+  text-align: left;
 }
 
 .proj-modal-section {
   margin-bottom: 22px;
+  text-align: left;
 }
 
 .proj-modal-section-title {
@@ -250,6 +253,7 @@
   margin: 0 0 10px 0;
   display: flex;
   align-items: center;
+  text-align: left;
 }
 
 .proj-modal-desc {
@@ -257,21 +261,30 @@
   font-size: 15px;
   line-height: 1.65;
   margin: 0;
+  text-align: left;
 }
 
 .proj-modal-highlights {
   list-style: none;
   padding: 0;
   margin: 0;
+  text-align: left;
 }
 
 .proj-modal-highlights li {
   font-family: "Google Sans Regular", sans-serif;
   font-size: 14.5px;
   line-height: 1.6;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   display: flex;
   align-items: flex-start;
+  text-align: left;
+  width: 100%;
+}
+
+.proj-modal-highlights li span {
+  flex: 1;
+  text-align: left;
 }
 
 .proj-modal-highlights li i {
